@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect width="40" height="40" rx="12" fill="#FFF0F0"/>
+<g transform="translate(8 8) scale(1)" fill="none" stroke="#DC0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></g>
+</svg>

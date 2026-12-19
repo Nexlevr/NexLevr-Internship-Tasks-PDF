@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="40" viewBox="0 -3 142 40">
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect x=".5" y=".5" width="141" height="33" rx="9" fill="#FFFFFF" stroke="#CFD2D6"/>
+<g transform="translate(28 9) scale(.6667)" fill="none" stroke="#505961" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" /></g>
+<text x="52" y="21.6" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#191D24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">View PDF</text>
+</svg>

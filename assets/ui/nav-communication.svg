@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="44" viewBox="0 -3 149 44">
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect x=".5" y=".5" width="148" height="37" rx="9" fill="#FFFFFF" stroke="#CFD2D6"/>
+<g transform="translate(12 11) scale(.6667)" fill="none" stroke="#DC0000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2z" /><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1" /></g>
+<text x="36" y="23.6" textLength="99" lengthAdjust="spacingAndGlyphs" fill="#191D24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Communication</text>
+</svg>
